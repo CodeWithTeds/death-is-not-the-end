@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "dory": {
+      "commit": "c4dd3b5765a91c8fa70bf6752acfce2cb250c524",
+      "computedHash": "a4711ac0d0ebb25c71689cb8760f38921d4e9606f9309661598c7c9f6b10c066",
+      "skillPath": "SKILL.md",
+      "source": "CodeWithTeds/dory",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
