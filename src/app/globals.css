@@ -225,48 +225,6 @@ body {
   margin-top: clamp(1rem, 3vh, 2rem);
 }
 
-.issue-pin[data-pinned="true"] .issue-panel-justice {
-  background: #101012;
-}
-
-.issue-pin[data-pinned="true"] .issue-panel-justice .issue-drug-inner {
-  display: grid;
-  flex: 1;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
-  gap: clamp(2rem, 5vw, 5rem);
-  align-items: center;
-  width: 100%;
-  max-width: 1320px;
-  height: 100%;
-  margin-inline: auto;
-  padding: clamp(2rem, 5vh, 4rem) clamp(1.5rem, 5vw, 5rem);
-}
-
-.issue-panel-justice {
-  background: #101012;
-}
-
-.issue-panel-inflation {
-  background: #0d0d0f;
-}
-
-.issue-pin[data-pinned="true"] .issue-panel-inflation {
-  background: #0d0d0f;
-}
-
-.issue-pin[data-pinned="true"] .issue-panel-inflation .issue-drug-inner {
-  display: grid;
-  flex: 1;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
-  gap: clamp(2rem, 5vw, 5rem);
-  align-items: center;
-  width: 100%;
-  max-width: 1320px;
-  height: 100%;
-  margin-inline: auto;
-  padding: clamp(2rem, 5vh, 4rem) clamp(1.5rem, 5vw, 5rem);
-}
-
 @media (max-height: 780px) {
   .issue-pin[data-pinned="true"] .issue-drug-inner {
     padding-block: 0.5rem;
