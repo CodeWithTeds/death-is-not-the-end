@@ -336,8 +336,8 @@ export function HomeIssueScroll() {
                   cases remain in court. No final judgment has been reached.
                 </p>
 
-                <dl className="mt-8 grid grid-cols-2 border-y border-white/[0.08] sm:grid-cols-4">
-                  <div className="border-b border-white/[0.08] px-0 py-5 sm:border-b-0 sm:border-r">
+                <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-8 border-t border-white/[0.08] pt-8 sm:grid-cols-4">
+                  <div>
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       Cases filed
                     </dt>
@@ -345,7 +345,7 @@ export function HomeIssueScroll() {
                       79
                     </dd>
                   </div>
-                  <div className="border-b border-l border-white/[0.08] px-4 py-5 sm:border-b-0 sm:border-l-0 sm:border-r">
+                  <div>
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       People accused
                     </dt>
@@ -353,7 +353,7 @@ export function HomeIssueScroll() {
                       67
                     </dd>
                   </div>
-                  <div className="px-5 py-5 sm:border-r sm:border-white/[0.08]">
+                  <div>
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       Projects in the cases
                     </dt>
@@ -361,7 +361,7 @@ export function HomeIssueScroll() {
                       ₱10.78B
                     </dd>
                   </div>
-                  <div className="border-l border-white/[0.08] px-4 py-5">
+                  <div>
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       Convictions
                     </dt>
@@ -465,8 +465,8 @@ export function HomeIssueScroll() {
                   </Link>
                 </figcaption>
 
-                <dl className="mt-4 grid grid-cols-4 border-y border-white/[0.08]">
-                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                <dl className="mt-4 grid grid-cols-4">
+                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Official count (2022)
                     </dt>
@@ -474,7 +474,7 @@ export function HomeIssueScroll() {
                       6,252
                     </dd>
                   </div>
-                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Truth Commission (documented)
                     </dt>
@@ -482,7 +482,7 @@ export function HomeIssueScroll() {
                       8,320
                     </dd>
                   </div>
-                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Cited by ICC prosecutor
                     </dt>
