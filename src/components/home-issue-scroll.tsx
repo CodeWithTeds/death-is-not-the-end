@@ -336,8 +336,8 @@ export function HomeIssueScroll() {
                   cases remain in court. No final judgment has been reached.
                 </p>
 
-                <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-8 border-t border-white/[0.08] pt-8 sm:grid-cols-4">
-                  <div>
+                <dl className="mt-8 grid grid-cols-2 border-y border-white/[0.08] sm:grid-cols-4">
+                  <div className="border-b border-white/[0.08] px-0 py-5 sm:border-b-0 sm:border-r">
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       Cases filed
                     </dt>
@@ -345,7 +345,7 @@ export function HomeIssueScroll() {
                       79
                     </dd>
                   </div>
-                  <div>
+                  <div className="border-b border-l border-white/[0.08] px-4 py-5 sm:border-b-0 sm:border-l-0 sm:border-r">
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       People accused
                     </dt>
@@ -353,7 +353,7 @@ export function HomeIssueScroll() {
                       67
                     </dd>
                   </div>
-                  <div>
+                  <div className="px-5 py-5 sm:border-r sm:border-white/[0.08]">
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       Projects in the cases
                     </dt>
@@ -361,7 +361,7 @@ export function HomeIssueScroll() {
                       ₱10.78B
                     </dd>
                   </div>
-                  <div>
+                  <div className="border-l border-white/[0.08] px-4 py-5">
                     <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                       Convictions
                     </dt>
@@ -419,9 +419,9 @@ export function HomeIssueScroll() {
                 </p>
 
                 <p className="mt-5 max-w-lg text-base leading-relaxed text-foreground/60 md:text-lg">
-                  The ICC charges him with crimes against humanity of murder
-                  and attempted murder. He has pleaded not guilty and is
-                  presumed innocent.
+                  The ICC charges him with crimes against humanity of murder and
+                  attempted murder. He has pleaded not guilty and is presumed
+                  innocent.
                 </p>
 
                 <p className="mt-4 max-w-lg text-[10px] leading-relaxed text-foreground/35">
@@ -454,8 +454,8 @@ export function HomeIssueScroll() {
                 <figcaption className="mt-3 flex flex-col gap-2 text-[10px] leading-relaxed text-foreground/35 sm:flex-row sm:items-start sm:justify-between">
                   <span>
                     Rodrigo Duterte at the Senate Blue Ribbon Committee probe
-                    into the drug war, October 2024. Senate Public Relations
-                    and Information Bureau / Public domain.
+                    into the drug war, October 2024. Senate Public Relations and
+                    Information Bureau / Public domain.
                   </span>
                   <Link
                     href="/drug-war"
@@ -464,6 +464,41 @@ export function HomeIssueScroll() {
                     Read the full account &#8594;
                   </Link>
                 </figcaption>
+
+                <dl className="mt-4 grid grid-cols-4 border-y border-white/[0.08]">
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
+                      Official count (2022)
+                    </dt>
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
+                      6,252
+                    </dd>
+                  </div>
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
+                      Truth Commission (documented)
+                    </dt>
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
+                      8,320
+                    </dd>
+                  </div>
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
+                      Cited by ICC prosecutor
+                    </dt>
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
+                      12,000–30,000
+                    </dd>
+                  </div>
+                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
+                      Rights groups
+                    </dt>
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
+                      20,000–30,000
+                    </dd>
+                  </div>
+                </dl>
               </figure>
             </div>
           </div>
@@ -549,7 +584,8 @@ export function HomeIssueScroll() {
                     />
                   </div>
                   <figcaption className="mt-3 text-[10px] leading-relaxed text-foreground/35">
-                    “How far can P800 go for Noche Buena?” INQUIRER.net / 2 December 2026.
+                    “How far can P800 go for Noche Buena?” INQUIRER.net / 2
+                    December 2026.
                   </figcaption>
                 </figure>
 
