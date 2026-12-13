@@ -14,7 +14,9 @@ export default function Home() {
           <h1 className="hero-title rise rise-delay-1 text-balance text-foreground">
             <span className="md:block">They don’t&nbsp;fear</span>{" "}
             <span className="md:block">the truth. They fear</span>{" "}
-            <span className="md:block">being remembered.</span>
+            <span className="md:block">
+              being <span className="text-[#E11D2E]">remembered.</span>
+            </span>
           </h1>
 
           <p

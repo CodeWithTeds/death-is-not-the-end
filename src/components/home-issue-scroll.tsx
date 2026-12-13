@@ -465,8 +465,8 @@ export function HomeIssueScroll() {
                   </Link>
                 </figcaption>
 
-                <dl className="mt-4 grid grid-cols-4">
-                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                <dl className="mt-4 grid grid-cols-4 border-y border-white/[0.08]">
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Official count (2022)
                     </dt>
@@ -474,7 +474,7 @@ export function HomeIssueScroll() {
                       6,252
                     </dd>
                   </div>
-                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Truth Commission (documented)
                     </dt>
@@ -482,7 +482,7 @@ export function HomeIssueScroll() {
                       8,320
                     </dd>
                   </div>
-                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Cited by ICC prosecutor
                     </dt>
@@ -500,6 +500,134 @@ export function HomeIssueScroll() {
                   </div>
                 </dl>
               </figure>
+            </div>
+          </div>
+
+          <div className="issue-panel issue-panel-inflation">
+            <div className="issue-drug-inner">
+              <div>
+                <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
+                  <span aria-hidden className="h-px w-7 bg-foreground/30" />
+                  The issue &middot; Inflation
+                </p>
+
+                <h2
+                  id="inflation"
+                  className="mt-8 max-w-xl text-balance text-[clamp(2.75rem,5.8vw,76px)] font-bold leading-[0.94] tracking-[-0.04em] text-foreground"
+                >
+                  ₱800 for
+                  <br />
+                  Noche Buena.
+                </h2>
+
+                <p className="mt-8 max-w-lg text-base leading-relaxed text-foreground/60 md:text-lg">
+                  Rising food prices make holiday spending a question of choice.
+                  Palace press officer Claire Castro said the final cost of an
+                  ₱800 Noche Buena depends on the menu and products families
+                  choose.
+                </p>
+
+                <p className="mt-5 max-w-lg text-[10px] leading-relaxed text-foreground/35">
+                  <span className="uppercase tracking-[0.16em] text-foreground/45">
+                    Reported &middot; 2 December 2026
+                  </span>{" "}
+                  The Philippine Amalgamated Supermarkets Association said ₱800
+                  could prepare a meal for five.
+                </p>
+
+                <p className="mt-5 max-w-lg text-[10px] leading-relaxed text-foreground/35">
+                  <span className="uppercase tracking-[0.16em] text-foreground/45">
+                    Context &middot; November 2026
+                  </span>{" "}
+                  Headline inflation eased to 7.4% in November 2026 from 7.8% in
+                  October, but remains well above the 1.5% recorded in November
+                  2025. Source: Philippine Statistics Authority, as reported by{" "}
+                  <a
+                    href="https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline decoration-foreground/20 underline-offset-2 transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+                  >
+                    Philstar
+                  </a>
+                  .
+                </p>
+
+                <a
+                  href="https://newsinfo.inquirer.net/2350826/how-far-can-p800-go-for-noche-buena-depends-on-menu-says-palace"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group mt-8 inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.24em] text-foreground/70 transition-colors duration-300 hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+                >
+                  Read the full report
+                  <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-0.5">
+                    &#8594;
+                  </span>
+                </a>
+              </div>
+
+              <aside
+                aria-label="Noche Buena inflation context"
+                className="issue-drug-gallery border-y border-white/[0.08] py-6 md:py-8"
+              >
+                <figure>
+                  <div className="relative aspect-[16/7] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+                    <Image
+                      src="/issues/inflation-spike/01-how-far-can-p800-go-for-noche-buena.png"
+                      alt="An illustration for the report on P800 Noche Buena meals in the Philippines."
+                      fill
+                      sizes="(max-width: 767px) 100vw, 45vw"
+                      className="object-cover grayscale"
+                    />
+                  </div>
+                  <figcaption className="mt-3 text-[10px] leading-relaxed text-foreground/35">
+                    “How far can P800 go for Noche Buena?” INQUIRER.net / 2
+                    December 2026.
+                  </figcaption>
+                </figure>
+
+                <dl className="mt-5 grid grid-cols-1 divide-y divide-white/[0.08] border-y border-white/[0.08]">
+                  <div className="grid grid-cols-[1fr_auto] items-baseline gap-6 py-5">
+                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                      Proposed budget
+                    </dt>
+                    <dd className="text-2xl font-semibold tracking-[-0.03em] text-foreground md:text-3xl">
+                      ₱800
+                    </dd>
+                  </div>
+                  <div className="grid grid-cols-[1fr_auto] items-baseline gap-6 py-5">
+                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                      Estimated household size
+                    </dt>
+                    <dd className="text-2xl font-semibold tracking-[-0.03em] text-foreground md:text-3xl">
+                      5 people
+                    </dd>
+                  </div>
+                  <div className="grid grid-cols-[1fr_auto] items-baseline gap-6 py-5">
+                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                      Final cost depends on
+                    </dt>
+                    <dd className="text-2xl font-semibold tracking-[-0.03em] text-foreground md:text-3xl">
+                      Menu
+                    </dd>
+                  </div>
+                </dl>
+
+                <p className="mt-5 max-w-xl text-[10px] leading-relaxed text-foreground/35">
+                  The debate is not only about a meal budget. It also reflects
+                  how rising grocery costs can stretch—or fail to stretch—what
+                  families can afford.
+                </p>
+
+                <a
+                  href="https://newsinfo.inquirer.net/2350826/how-far-can-p800-go-for-noche-buena-depends-on-menu-says-palace"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-5 inline-flex text-[10px] uppercase tracking-[0.14em] text-foreground/55 transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+                >
+                  INQUIRER.net &#8599;
+                </a>
+              </aside>
             </div>
           </div>
         </div>
