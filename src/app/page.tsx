@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="relative flex min-h-svh flex-col overflow-hidden">
@@ -36,6 +38,19 @@ export default function Home() {
         >
           Bakit kumukupas at nawawala ang galit ng mga Pilipino?
         </p>
+
+        <Link
+          href="/remember"
+          className="rise rise-delay-3 group mt-14 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-[0.24em] text-foreground/60 transition-colors duration-300 hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground md:mt-16"
+        >
+          Why this exists
+          <span
+            aria-hidden
+            className="inline-block transition-transform duration-300 group-hover:translate-x-0.5"
+          >
+            &#8594;
+          </span>
+        </Link>
       </section>
     </main>
   );
