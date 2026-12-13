@@ -500,6 +500,24 @@ export function HomeIssueScroll() {
                   could prepare a meal for five.
                 </p>
 
+                <p className="mt-5 max-w-lg text-[10px] leading-relaxed text-foreground/35">
+                  <span className="uppercase tracking-[0.16em] text-foreground/45">
+                    Context &middot; November 2026
+                  </span>{" "}
+                  Headline inflation eased to 7.4% in November 2026 from 7.8% in
+                  October, but remains well above the 1.5% recorded in November
+                  2025. Source: Philippine Statistics Authority, as reported by{" "}
+                  <a
+                    href="https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline decoration-foreground/20 underline-offset-2 transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+                  >
+                    Philstar
+                  </a>
+                  .
+                </p>
+
                 <a
                   href="https://newsinfo.inquirer.net/2350826/how-far-can-p800-go-for-noche-buena-depends-on-menu-says-palace"
                   target="_blank"
