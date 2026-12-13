@@ -701,7 +701,7 @@ export default function VoicesPage() {
           </div>
 
           <p className="mt-10 max-w-3xl text-[10px] leading-relaxed text-foreground/30">
-            Protest photographs from the project's public-domain archive. All
+            Protest photographs from the project&apos;s public-domain archive. All
             subjects depicted are presumed to be exercising their constitutional
             right to peaceful assembly.
           </p>
