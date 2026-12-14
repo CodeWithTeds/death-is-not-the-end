@@ -319,7 +319,7 @@ export default function DrugWarPage() {
             The dead were counted in different ways.
           </h2>
 
-          <dl className="mt-12 grid gap-px border border-white/8 bg-white/8 sm:grid-cols-3">
+          <dl className="mt-12 grid grid-cols-2 gap-px border border-white/8 bg-white/8 sm:grid-cols-3">
             <div className="bg-background p-6 md:p-8">
               <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                 Official government count
@@ -343,7 +343,7 @@ export default function DrugWarPage() {
                 Estimated deaths from 2016 to 2019 alone.
               </p>
             </div>
-            <div className="bg-background p-6 md:p-8">
+            <div className="col-span-2 bg-background p-6 sm:col-span-1 md:p-8">
               <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                 Rights groups’ tally
               </dt>

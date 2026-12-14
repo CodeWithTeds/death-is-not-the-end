@@ -337,35 +337,35 @@ export function HomeIssueScroll() {
                 </p>
 
                 <dl className="mt-8 grid grid-cols-2 border-y border-white/[0.08] sm:grid-cols-4">
-                  <div className="border-b border-white/[0.08] px-0 py-5 sm:border-b-0 sm:border-r">
-                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                  <div className="border-b border-r border-white/[0.08] bg-[#0c0c0e] px-3 py-4 text-center sm:border-b-0 sm:px-2 md:px-3">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Cases filed
                     </dt>
-                    <dd className="mt-2 text-3xl font-semibold tracking-[-0.03em] text-foreground md:text-4xl">
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
                       79
                     </dd>
                   </div>
-                  <div className="border-b border-l border-white/[0.08] px-4 py-5 sm:border-b-0 sm:border-l-0 sm:border-r">
-                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                  <div className="border-b border-white/[0.08] bg-[#0c0c0e] px-3 py-4 text-center sm:border-b-0 sm:border-r sm:px-2 md:px-3">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       People accused
                     </dt>
-                    <dd className="mt-2 text-3xl font-semibold tracking-[-0.03em] text-foreground md:text-4xl">
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
                       67
                     </dd>
                   </div>
-                  <div className="px-0 py-5 sm:border-r sm:border-white/[0.08] sm:px-4">
-                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-3 py-4 text-center sm:px-2 md:px-3">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Projects in the cases
                     </dt>
-                    <dd className="mt-2 text-3xl font-semibold tracking-[-0.03em] text-foreground md:text-4xl">
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
                       ₱10.78B
                     </dd>
                   </div>
-                  <div className="border-l border-white/[0.08] px-4 py-5">
-                    <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
+                  <div className="bg-[#0c0c0e] px-3 py-4 text-center sm:px-2 md:px-3">
+                    <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Convictions
                     </dt>
-                    <dd className="mt-2 text-3xl font-semibold tracking-[-0.03em] text-foreground md:text-4xl">
+                    <dd className="mt-1 whitespace-nowrap text-sm font-semibold tracking-[-0.03em] text-foreground sm:text-lg md:text-xl">
                       0
                     </dd>
                   </div>
@@ -465,8 +465,8 @@ export function HomeIssueScroll() {
                   </Link>
                 </figcaption>
 
-                <dl className="mt-4 grid grid-cols-4 border-y border-white/[0.08]">
-                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                <dl className="mt-4 grid grid-cols-2 border-y border-white/[0.08] sm:grid-cols-4">
+                  <div className="border-b border-r border-white/[0.08] bg-[#0c0c0e] px-3 py-4 text-center sm:border-b-0 sm:px-2 md:px-3">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Official count (2022)
                     </dt>
@@ -474,7 +474,7 @@ export function HomeIssueScroll() {
                       6,252
                     </dd>
                   </div>
-                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="border-b border-white/[0.08] bg-[#0c0c0e] px-3 py-4 text-center sm:border-b-0 sm:border-r sm:px-2 md:px-3">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Truth Commission (documented)
                     </dt>
@@ -482,7 +482,7 @@ export function HomeIssueScroll() {
                       8,320
                     </dd>
                   </div>
-                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="border-r border-white/[0.08] bg-[#0c0c0e] px-3 py-4 text-center sm:px-2 md:px-3">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Cited by ICC prosecutor
                     </dt>
@@ -490,7 +490,7 @@ export function HomeIssueScroll() {
                       12,000–30,000
                     </dd>
                   </div>
-                  <div className="bg-[#0c0c0e] px-1 py-3 text-center sm:px-2 md:px-3 md:py-4">
+                  <div className="bg-[#0c0c0e] px-3 py-4 text-center sm:px-2 md:px-3">
                     <dt className="text-[7px] font-medium uppercase leading-tight tracking-[0.08em] text-foreground/35 sm:text-[8px] md:tracking-[0.12em]">
                       Rights groups
                     </dt>
