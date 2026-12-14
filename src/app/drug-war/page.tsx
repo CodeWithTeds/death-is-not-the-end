@@ -160,8 +160,8 @@ const sources = [
 export default function DrugWarPage() {
   return (
     <main className="relative flex flex-1 flex-col">
-      <article className="mx-auto w-full max-w-[1320px] px-6 md:px-10">
-        <header className="border-b border-white/[0.08] pb-16 pt-20 md:pb-24 md:pt-28">
+      <article className="mx-auto w-full max-w-330 px-6 md:px-10">
+        <header className="border-b border-white/8 pb-16 pt-20 md:pb-24 md:pt-28">
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
             The issue &middot; Drug war
@@ -188,8 +188,8 @@ export default function DrugWarPage() {
           </div>
         </header>
 
-        <figure className="border-b border-white/[0.08] py-10 md:py-14">
-          <div className="relative aspect-[16/8] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+        <figure className="border-b border-white/8 py-10 md:py-14">
+          <div className="relative aspect-16/8 overflow-hidden border border-white/8 bg-white/3">
             <Image
               src="/issues/drug-war/08-duterte-senate-blue-ribbon-drug-war-probe.jpg"
               alt="Former President Rodrigo Duterte at the Senate Blue Ribbon Committee probe into the drug war."
@@ -211,7 +211,7 @@ export default function DrugWarPage() {
 
         <section
           aria-labelledby="latest-update"
-          className="grid gap-12 border-b border-white/[0.08] py-16 md:grid-cols-[250px_1fr] md:gap-20 md:py-24"
+          className="grid gap-12 border-b border-white/8 py-16 md:grid-cols-[250px_1fr] md:gap-20 md:py-24"
         >
           <aside className="md:sticky md:top-24 md:self-start">
             <h2
@@ -237,7 +237,7 @@ export default function DrugWarPage() {
               December after nine hearing days and five prosecution witnesses.
             </p>
 
-            <ol className="mt-10 grid gap-4 border-t border-white/[0.08] pt-8 text-sm leading-relaxed text-foreground/55">
+            <ol className="mt-10 grid gap-4 border-t border-white/8 pt-8 text-sm leading-relaxed text-foreground/55">
               <li className="grid gap-2 sm:grid-cols-[150px_1fr]">
                 <span className="uppercase tracking-[0.14em] text-foreground/35">
                   12 March 2025
@@ -305,7 +305,7 @@ export default function DrugWarPage() {
 
         <section
           aria-labelledby="the-toll"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -319,7 +319,7 @@ export default function DrugWarPage() {
             The dead were counted in different ways.
           </h2>
 
-          <dl className="mt-12 grid gap-px border border-white/[0.08] bg-white/[0.08] sm:grid-cols-3">
+          <dl className="mt-12 grid gap-px border border-white/8 bg-white/8 sm:grid-cols-3">
             <div className="bg-background p-6 md:p-8">
               <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                 Official government count
@@ -382,7 +382,7 @@ export default function DrugWarPage() {
 
         <section
           aria-labelledby="victims"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -400,7 +400,7 @@ export default function DrugWarPage() {
             {victims.map((victim) => (
               <article
                 key={victim.name}
-                className="flex flex-col border border-white/[0.08] bg-white/[0.015] p-6 md:p-8"
+                className="flex flex-col border border-white/8 bg-white/1.5 p-6 md:p-8"
               >
                 <p className="text-[10px] uppercase tracking-[0.16em] text-foreground/35">
                   {victim.date} &middot; {victim.place}
@@ -414,7 +414,7 @@ export default function DrugWarPage() {
                 <p className="mt-5 text-sm leading-relaxed text-foreground/60">
                   {victim.story}
                 </p>
-                <p className="mt-5 border-t border-white/[0.08] pt-5 text-sm leading-relaxed text-foreground/55">
+                <p className="mt-5 border-t border-white/8 pt-5 text-sm leading-relaxed text-foreground/55">
                   <span className="text-foreground/35">Accountability: </span>
                   {victim.accountability}
                 </p>
@@ -460,7 +460,7 @@ export default function DrugWarPage() {
           </aside>
 
           <div>
-            <ol className="grid gap-4 border-t border-white/[0.08] pt-8">
+            <ol className="grid gap-4 border-t border-white/8 pt-8">
               {sources.map((source) => (
                 <li key={source.href} className="text-sm leading-relaxed">
                   <a
@@ -478,7 +478,7 @@ export default function DrugWarPage() {
               ))}
             </ol>
 
-            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/[0.08] pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/8 pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
               <a
                 href="/issues/drug-war/credits.json"
                 target="_blank"

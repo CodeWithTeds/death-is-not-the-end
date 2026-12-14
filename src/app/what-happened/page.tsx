@@ -79,8 +79,8 @@ const sources = [
 export default function WhatHappenedPage() {
   return (
     <main className="relative flex flex-1 flex-col">
-      <article className="mx-auto w-full max-w-[1320px] px-6 md:px-10">
-        <header className="border-b border-white/[0.08] pb-16 pt-20 md:pb-24 md:pt-28">
+      <article className="mx-auto w-full max-w-330 px-6 md:px-10">
+        <header className="border-b border-white/8 pb-16 pt-20 md:pb-24 md:pt-28">
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
             What happened?
@@ -107,8 +107,8 @@ export default function WhatHappenedPage() {
           </div>
         </header>
 
-        <figure className="border-b border-white/[0.08] py-10 md:py-14">
-          <div className="relative aspect-[16/8] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+        <figure className="border-b border-white/8 py-10 md:py-14">
+          <div className="relative aspect-16/8 overflow-hidden border border-white/8 bg-white/3">
             <Image
               src="/issues/flood-control-scandal/02-2025-08-14-pbbm-inspects-unfinished-flyover-ongoing-flood-control-project-in-iloilo-01.jpg"
               alt="President Marcos inspects a concrete flood-control project beside an excavator in Iloilo."
@@ -131,7 +131,7 @@ export default function WhatHappenedPage() {
 
         <section
           aria-labelledby="the-short-version"
-          className="grid gap-12 border-b border-white/[0.08] py-16 md:grid-cols-[250px_1fr] md:gap-20 md:py-24"
+          className="grid gap-12 border-b border-white/8 py-16 md:grid-cols-[250px_1fr] md:gap-20 md:py-24"
         >
           <aside className="md:sticky md:top-24 md:self-start">
             <h2
@@ -141,7 +141,7 @@ export default function WhatHappenedPage() {
               The short version
             </h2>
 
-            <dl className="mt-7 divide-y divide-white/[0.08] border-y border-white/[0.08]">
+            <dl className="mt-7 divide-y divide-white/8 border-y border-white/8">
               {stats.map((stat) => (
                 <div
                   key={stat.label}
@@ -210,9 +210,9 @@ export default function WhatHappenedPage() {
           </div>
         </section>
 
-        <section className="grid gap-6 border-b border-white/[0.08] py-14 md:grid-cols-2 md:py-20">
+        <section className="grid gap-6 border-b border-white/8 py-14 md:grid-cols-2 md:py-20">
           <figure>
-            <div className="relative aspect-[4/3] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+            <div className="relative aspect-4/3 overflow-hidden border border-white/8 bg-white/3">
               <Image
                 src="/issues/flood-control-scandal/13-dalaquitan-bridge-pampanga-ghost-project-allegations-2026-06-27-san-matias-santo-tomas-01.jpg"
                 alt="A concrete slope protection and riverbank beside the Dalaquitan Bridge in Pampanga."
@@ -229,7 +229,7 @@ export default function WhatHappenedPage() {
           </figure>
 
           <figure>
-            <div className="relative aspect-[4/3] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+            <div className="relative aspect-4/3 overflow-hidden border border-white/8 bg-white/3">
               <Image
                 src="/issues/flood-control-scandal/32-youth-groups-launch-the-coalition-youth-against-kurakot-yak-to-mobilize-students-and-young.jpg"
                 alt="Young activists raise their fists behind signs reading Youth Against Kurakot."
@@ -248,7 +248,7 @@ export default function WhatHappenedPage() {
 
         <section
           aria-labelledby="case-tracker"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <div>
@@ -258,7 +258,7 @@ export default function WhatHappenedPage() {
               </p>
               <h2
                 id="case-tracker"
-                className="mt-6 text-balance text-[clamp(2rem,4.2vw,52px)] font-bold leading-[1] tracking-[-0.035em] text-foreground"
+                className="mt-6 text-balance text-[clamp(2rem,4.2vw,52px)] font-bold leading-none tracking-[-0.035em] text-foreground"
               >
                 The case tracker
               </h2>
@@ -290,7 +290,7 @@ export default function WhatHappenedPage() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Open the full case tracker infographic"
-              className="block border border-white/[0.08] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+              className="block border border-white/8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
             >
               <Image
                 src={poster}
@@ -341,7 +341,7 @@ export default function WhatHappenedPage() {
 
         <section
           aria-labelledby="sources"
-          className="border-t border-white/[0.08] pb-16 pt-10 md:pb-20"
+          className="border-t border-white/8 pb-16 pt-10 md:pb-20"
         >
           <h2
             id="sources"

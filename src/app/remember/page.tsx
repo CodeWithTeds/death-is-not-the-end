@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function Remember() {
   return (
     <main className="relative flex flex-1 flex-col overflow-hidden">
-      <section className="mx-auto flex w-full max-w-[1320px] flex-1 flex-col justify-center px-6 py-24 md:px-10">
+      <section className="mx-auto flex w-full max-w-330 flex-1 flex-col justify-center px-6 py-24 md:px-10">
         <div className="mx-auto max-w-4xl text-center">
           <p className="statement-title rise rise-delay-1 text-foreground">
             How easily accountability can be overshadowed by time, political

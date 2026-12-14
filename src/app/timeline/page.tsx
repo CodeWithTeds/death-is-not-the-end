@@ -688,10 +688,10 @@ const sources = [
 export default function TimelinePage() {
   return (
     <main className="relative flex flex-1 flex-col">
-      <article className="mx-auto w-full max-w-[1320px] px-6 md:px-10">
+      <article className="mx-auto w-full max-w-330 px-6 md:px-10">
 
         {/* Header */}
-        <header className="border-b border-white/[0.08] pb-16 pt-20 md:pb-24 md:pt-28">
+        <header className="border-b border-white/8 pb-16 pt-20 md:pb-24 md:pt-28">
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
             The forgotten timeline
@@ -734,7 +734,7 @@ export default function TimelinePage() {
             <section
               key={block.year}
               aria-labelledby={`year-${block.year}`}
-              className="border-b border-white/[0.08] pb-16 pt-0 first:pt-0 md:pb-24"
+              className="border-b border-white/8 pb-16 pt-0 first:pt-0 md:pb-24"
             >
               <div className="mt-16 grid gap-10 first:mt-0 md:grid-cols-[160px_1fr] md:gap-16">
                 {/* Year label */}
@@ -753,7 +753,7 @@ export default function TimelinePage() {
                 </div>
 
                 {/* Events */}
-                <ol className="grid gap-px border border-white/[0.08] bg-white/[0.08]">
+                <ol className="grid gap-px border border-white/8 bg-white/8">
                   {block.events.map((event, i) => (
                     <li key={i} className="bg-background p-6 md:p-8">
                       <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2">
@@ -806,7 +806,7 @@ export default function TimelinePage() {
         </div>
 
         {/* Closing note */}
-        <div className="border-b border-white/[0.08] pb-16 md:pb-24">
+        <div className="border-b border-white/8 pb-16 md:pb-24">
           <p className="max-w-3xl text-base leading-relaxed text-foreground/50 md:text-lg">
             The timeline does not end here. The ICC trial continues. All
             flood-control cases are at the arraignment or early trial stage
@@ -840,7 +840,7 @@ export default function TimelinePage() {
           </aside>
 
           <div>
-            <ol className="grid gap-4 border-t border-white/[0.08] pt-8">
+            <ol className="grid gap-4 border-t border-white/8 pt-8">
               {sources.map((source) => (
                 <li key={source.href} className="text-sm leading-relaxed">
                   <a
@@ -858,7 +858,7 @@ export default function TimelinePage() {
               ))}
             </ol>
 
-            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/[0.08] pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/8 pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
               <Link
                 href="/justice"
                 className="text-foreground/55 transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"

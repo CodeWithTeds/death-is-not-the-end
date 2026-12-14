@@ -294,10 +294,10 @@ const sources = [
 export default function JusticePage() {
   return (
     <main className="relative flex flex-1 flex-col">
-      <article className="mx-auto w-full max-w-[1320px] px-6 md:px-10">
+      <article className="mx-auto w-full max-w-330 px-6 md:px-10">
 
         {/* Header */}
-        <header className="border-b border-white/[0.08] pb-16 pt-20 md:pb-24 md:pt-28">
+        <header className="border-b border-white/8 pb-16 pt-20 md:pb-24 md:pt-28">
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
             Justice tracker
@@ -327,14 +327,14 @@ export default function JusticePage() {
         {/* Summary stats */}
         <section
           aria-labelledby="summary"
-          className="border-b border-white/[0.08] py-16 md:py-20"
+          className="border-b border-white/8 py-16 md:py-20"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
             At a glance
           </p>
 
-          <dl className="mt-10 grid gap-px border border-white/[0.08] bg-white/[0.08] sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="mt-10 grid gap-px border border-white/8 bg-white/8 sm:grid-cols-2 lg:grid-cols-4">
             <div className="bg-background p-6 md:p-8">
               <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                 ICC trial
@@ -385,7 +385,7 @@ export default function JusticePage() {
         {/* Duterte ICC Trial */}
         <section
           aria-labelledby="icc-trial"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -409,7 +409,7 @@ export default function JusticePage() {
                 innocent.
               </p>
 
-              <ol className="mt-10 grid gap-4 border-t border-white/[0.08] pt-8 text-sm leading-relaxed text-foreground/55">
+              <ol className="mt-10 grid gap-4 border-t border-white/8 pt-8 text-sm leading-relaxed text-foreground/55">
                 {iccTimeline.map((item) => (
                   <li key={item.date} className="grid gap-2 sm:grid-cols-[180px_1fr]">
                     <span className="text-[10px] uppercase tracking-[0.14em] text-foreground/35">
@@ -421,7 +421,7 @@ export default function JusticePage() {
               </ol>
             </div>
 
-            <aside className="min-w-[200px] border border-white/[0.08] bg-white/[0.015] p-6">
+            <aside className="min-w-50 border border-white/8 bg-white/1.5 p-6">
               <p className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/45">
                 Current status
               </p>
@@ -464,7 +464,7 @@ export default function JusticePage() {
         {/* Drug war domestic accountability */}
         <section
           aria-labelledby="domestic"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -487,8 +487,8 @@ export default function JusticePage() {
             domestic accountability.
           </p>
 
-          <div className="mt-12 overflow-hidden border border-white/[0.08]">
-            <div className="hidden grid-cols-[1fr_1fr_1fr_1fr] gap-px border-b border-white/[0.08] bg-white/[0.08] sm:grid">
+          <div className="mt-12 overflow-hidden border border-white/8">
+            <div className="hidden grid-cols-[1fr_1fr_1fr_1fr] gap-px border-b border-white/8 bg-white/8 sm:grid">
               <div className="bg-background px-6 py-3">
                 <p className="text-[9px] font-medium uppercase tracking-[0.18em] text-foreground/35">
                   Victim
@@ -511,7 +511,7 @@ export default function JusticePage() {
               </div>
             </div>
 
-            <ul className="grid gap-px bg-white/[0.08]">
+            <ul className="grid gap-px bg-white/8">
               {ejkCases.map((c) => (
                 <li key={c.victim} className="bg-background">
                   <div className="grid gap-4 p-6 sm:grid-cols-[1fr_1fr_1fr_1fr] sm:items-start md:p-8">
@@ -569,7 +569,7 @@ export default function JusticePage() {
         {/* Flood control */}
         <section
           aria-labelledby="flood-control"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -590,7 +590,7 @@ export default function JusticePage() {
             or early trial stage. No case has reached a verdict.
           </p>
 
-          <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-8 border-t border-white/[0.08] pt-8 sm:grid-cols-4">
+          <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-8 border-t border-white/8 pt-8 sm:grid-cols-4">
             <div>
               <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                 Cases filed
@@ -629,12 +629,12 @@ export default function JusticePage() {
             {floodCases.map((c) => (
               <div
                 key={c.name}
-                className="border border-white/[0.08] bg-white/[0.015]"
+                className="border border-white/8 bg-white/1.5"
               >
                 <div className="grid gap-6 p-6 md:grid-cols-[1fr_auto] md:items-start md:gap-10 md:p-8">
                   <div>
                     <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                      <h3 className="text-xl font-semibold tracking-[-0.025em] text-foreground">
+                      <h3 className="text-xl font-semibold tracking-tight text-foreground">
                         {c.name}
                       </h3>
                       <p className="text-[10px] uppercase tracking-[0.14em] text-foreground/40">
@@ -705,7 +705,7 @@ export default function JusticePage() {
           </aside>
 
           <div>
-            <ol className="grid gap-4 border-t border-white/[0.08] pt-8">
+            <ol className="grid gap-4 border-t border-white/8 pt-8">
               {sources.map((source) => (
                 <li key={source.href} className="text-sm leading-relaxed">
                   <a
@@ -723,7 +723,7 @@ export default function JusticePage() {
               ))}
             </ol>
 
-            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/[0.08] pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/8 pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
               <Link
                 href="/drug-war"
                 className="text-foreground/55 transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"

@@ -7,10 +7,10 @@ export default function Home() {
       <section className="hero-screen relative flex flex-1 flex-col items-center justify-center px-6 py-24 text-center md:px-10">
         <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
           <div className="absolute inset-0 bg-[radial-gradient(115%_85%_at_50%_-12%,rgba(250,250,250,0.08),rgba(250,250,250,0)_62%)]" />
-          <div className="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-black/40 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-72 bg-linear-to-t from-black/40 to-transparent" />
         </div>
 
-        <div className="relative flex w-full max-w-[1320px] flex-col items-center">
+        <div className="relative flex w-full max-w-330 flex-col items-center">
           <h1 className="hero-title rise rise-delay-1 text-balance text-foreground">
             <span className="md:block">They don’t&nbsp;fear</span>{" "}
             <span className="md:block">the truth. They fear</span>{" "}
@@ -46,7 +46,7 @@ export default function Home() {
         >
           <span className="flex flex-col items-center gap-3 text-[9px] font-medium uppercase tracking-[0.26em] text-foreground/30">
             Scroll
-            <span className="h-9 w-px bg-gradient-to-b from-foreground/25 to-transparent" />
+            <span className="h-9 w-px bg-linear-to-b from-foreground/25 to-transparent" />
           </span>
         </div>
       </section>

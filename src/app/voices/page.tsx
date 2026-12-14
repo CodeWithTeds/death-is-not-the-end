@@ -376,10 +376,10 @@ const sources = [
 export default function VoicesPage() {
   return (
     <main className="relative flex flex-1 flex-col">
-      <article className="mx-auto w-full max-w-[1320px] px-6 md:px-10">
+      <article className="mx-auto w-full max-w-330 px-6 md:px-10">
 
         {/* Header */}
-        <header className="border-b border-white/[0.08] pb-16 pt-20 md:pb-24 md:pt-28">
+        <header className="border-b border-white/8 pb-16 pt-20 md:pb-24 md:pt-28">
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
             Voices we must remember
@@ -407,8 +407,8 @@ export default function VoicesPage() {
         </header>
 
         {/* Hero image */}
-        <figure className="border-b border-white/[0.08] py-10 md:py-14">
-          <div className="relative aspect-[16/7] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+        <figure className="border-b border-white/8 py-10 md:py-14">
+          <div className="relative aspect-16/7 overflow-hidden border border-white/8 bg-white/3">
             <Image
               src="/issues/drug-war/02-protest-against-oplan-tokhang-remembering-victims.jpg"
               alt="Protest mobilization against Oplan Tokhang, remembering drug-war victims."
@@ -431,7 +431,7 @@ export default function VoicesPage() {
         {/* Families of victims */}
         <section
           aria-labelledby="families"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -455,7 +455,7 @@ export default function VoicesPage() {
             {families.map((voice) => (
               <article
                 key={voice.name}
-                className="flex flex-col border border-white/[0.08] bg-white/[0.015] p-6 md:p-8"
+                className="flex flex-col border border-white/8 bg-white/1.5 p-6 md:p-8"
               >
                 <p className="text-[10px] uppercase tracking-[0.16em] text-foreground/35">
                   {voice.period}
@@ -469,7 +469,7 @@ export default function VoicesPage() {
                 <p className="mt-5 text-sm leading-relaxed text-foreground/60">
                   {voice.story}
                 </p>
-                <p className="mt-5 border-t border-white/[0.08] pt-5 text-sm leading-relaxed text-foreground/55">
+                <p className="mt-5 border-t border-white/8 pt-5 text-sm leading-relaxed text-foreground/55">
                   <span className="text-foreground/35">Now: </span>
                   {voice.status}
                 </p>
@@ -496,7 +496,7 @@ export default function VoicesPage() {
         {/* Advocates */}
         <section
           aria-labelledby="advocates"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -520,10 +520,10 @@ export default function VoicesPage() {
             {advocates.map((voice) => (
               <article
                 key={voice.name}
-                className="flex flex-col border border-white/[0.08] bg-white/[0.015]"
+                className="flex flex-col border border-white/8 bg-white/1.5"
               >
                 {"image" in voice && voice.image && (
-                  <div className="relative aspect-[16/9] overflow-hidden border-b border-white/[0.08]">
+                  <div className="relative aspect-video overflow-hidden border-b border-white/8">
                     <Image
                       src={voice.image.src}
                       alt={voice.image.alt}
@@ -546,7 +546,7 @@ export default function VoicesPage() {
                 <p className="mt-5 text-sm leading-relaxed text-foreground/60">
                   {voice.story}
                 </p>
-                <p className="mt-5 border-t border-white/[0.08] pt-5 text-sm leading-relaxed text-foreground/55">
+                <p className="mt-5 border-t border-white/8 pt-5 text-sm leading-relaxed text-foreground/55">
                   <span className="text-foreground/35">Now: </span>
                   {voice.status}
                 </p>
@@ -574,7 +574,7 @@ export default function VoicesPage() {
         {/* Indigenous voices — Pax Silica */}
         <section
           aria-labelledby="indigenous"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -601,7 +601,7 @@ export default function VoicesPage() {
             {indigenousVoices.map((voice) => (
               <article
                 key={voice.name}
-                className="flex flex-col border border-white/[0.08] bg-white/[0.015] p-6 md:p-8"
+                className="flex flex-col border border-white/8 bg-white/1.5 p-6 md:p-8"
               >
                 <p className="text-[10px] uppercase tracking-[0.16em] text-foreground/35">
                   {voice.period}
@@ -615,7 +615,7 @@ export default function VoicesPage() {
                 <p className="mt-5 text-sm leading-relaxed text-foreground/60">
                   {voice.story}
                 </p>
-                <p className="mt-5 border-t border-white/[0.08] pt-5 text-sm leading-relaxed text-foreground/55">
+                <p className="mt-5 border-t border-white/8 pt-5 text-sm leading-relaxed text-foreground/55">
                   <span className="text-foreground/35">Status: </span>
                   {voice.status}
                 </p>
@@ -652,7 +652,7 @@ export default function VoicesPage() {
         {/* The rallies */}
         <section
           aria-labelledby="the-rallies"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -676,7 +676,7 @@ export default function VoicesPage() {
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {rallies.map((rally) => (
               <figure key={rally.label}>
-                <div className="relative aspect-[4/3] overflow-hidden border border-white/[0.08] bg-white/[0.03]">
+                <div className="relative aspect-4/3 overflow-hidden border border-white/8 bg-white/3">
                   <Image
                     src={rally.image.src}
                     alt={rally.image.alt}
@@ -710,7 +710,7 @@ export default function VoicesPage() {
         {/* Pax Silica rallies */}
         <section
           aria-labelledby="pax-silica-rallies"
-          className="border-b border-white/[0.08] py-16 md:py-24"
+          className="border-b border-white/8 py-16 md:py-24"
         >
           <p className="flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.24em] text-foreground/45">
             <span aria-hidden className="h-px w-7 bg-foreground/30" />
@@ -737,7 +737,7 @@ export default function VoicesPage() {
             {paxSilicaRallies.map((rally) => (
               <div
                 key={rally.label}
-                className="border border-white/[0.08] bg-white/[0.015] p-6 md:p-8"
+                className="border border-white/8 bg-white/1.5 p-6 md:p-8"
               >
                 <dt>
                   <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-foreground/45">
@@ -754,7 +754,7 @@ export default function VoicesPage() {
             ))}
           </dl>
 
-          <dl className="mt-10 grid grid-cols-2 gap-x-8 gap-y-8 border-t border-white/[0.08] pt-8 sm:grid-cols-4">
+          <dl className="mt-10 grid grid-cols-2 gap-x-8 gap-y-8 border-t border-white/8 pt-8 sm:grid-cols-4">
             <div>
               <dt className="text-[10px] font-medium uppercase tracking-[0.16em] text-foreground/40">
                 Arrested (Nov. 15–16)
@@ -818,7 +818,7 @@ export default function VoicesPage() {
         {/* Organizations */}
         <section
           aria-labelledby="organizations"
-          className="grid gap-12 border-b border-white/[0.08] py-16 md:grid-cols-[250px_1fr] md:gap-20 md:py-24"
+          className="grid gap-12 border-b border-white/8 py-16 md:grid-cols-[250px_1fr] md:gap-20 md:py-24"
         >
           <aside className="md:sticky md:top-24 md:self-start">
             <h2
@@ -834,7 +834,7 @@ export default function VoicesPage() {
           </aside>
 
           <div>
-            <dl className="grid gap-px border border-white/[0.08] bg-white/[0.08] sm:grid-cols-2">
+            <dl className="grid gap-px border border-white/8 bg-white/8 sm:grid-cols-2">
               {organizations.map((org) => (
                 <div key={org.name} className="bg-background p-6 md:p-8">
                   <dt className="text-sm font-semibold tracking-[-0.02em] text-foreground">
@@ -876,7 +876,7 @@ export default function VoicesPage() {
           </aside>
 
           <div>
-            <ol className="grid gap-4 border-t border-white/[0.08] pt-8">
+            <ol className="grid gap-4 border-t border-white/8 pt-8">
               {sources.map((source) => (
                 <li key={source.href} className="text-sm leading-relaxed">
                   <a
@@ -894,7 +894,7 @@ export default function VoicesPage() {
               ))}
             </ol>
 
-            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/[0.08] pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/8 pt-8 text-[11px] font-medium uppercase tracking-[0.18em]">
               <Link
                 href="/drug-war"
                 className="text-foreground/55 transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
